@@ -1,0 +1,7 @@
+{
+  "name": "Copy of SecureID Manager fikradpro",
+  "description": "A comprehensive ID Card Management System featuring Admin Dashboard, ID Generation with PDF export, and AI-powered Scanning/Verification using Gemini.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
